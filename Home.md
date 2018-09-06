@@ -10,12 +10,35 @@ Esse repositório tem por objetivo conter os códigos e documentação dos algor
 
 # Trabalhos
 
-### Trabalho 1
+### [X] [Trabalho 1](https://github.com/CarlosAdir/PVC/wiki/Trabalho1)
+
+### [ ] [Trabalho 2](https://github.com/CarlosAdir/PVC/wiki/Trabalho2)
+
+### [ ] [Trabalho 3](https://github.com/CarlosAdir/PVC/wiki/Trabalho3)
+
+### [ ] [Trabalho 4](https://github.com/CarlosAdir/PVC/wiki/Trabalho4)
+
+### [ ] [Trabalho 5](https://github.com/CarlosAdir/PVC/wiki/Trabalho5)
+
+### [ ] [Trabalho 6](https://github.com/CarlosAdir/PVC/wiki/Trabalho6)
+
+### [ ] [Trabalho 7](https://github.com/CarlosAdir/PVC/wiki/Trabalho7)
 
 
-# Sistema
+# Configurações do sistema
 
-Ubuntu 16.04
-OpenCV versão 4.0.0-pre
+Sistema | Versão
+------- | ------
+OpenCV  | 4.0.0-pre
+OS      | Ubuntu 16.04.10
+Compilador C++ | g++ 5.4.0
+Python3 | Python 3.5.2
+pdfLaTeX | pdfTeX 3.14159265-2.6-1.40.16
+BibTeX  | BibTeX 0.99d
+kpathsea | 6.2.1
 
-# Autor
+# Autores
+
+Nome | Email
+---- | -----
+Carlos Adir | carlos.adir.leite@gmail.com
