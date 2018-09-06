@@ -10,19 +10,19 @@ Esse repositório tem por objetivo conter os códigos e documentação dos algor
 
 # Trabalhos
 
-### [X] [Trabalho 1](https://github.com/CarlosAdir/PVC/wiki/Trabalho1)
+* [X] [Trabalho 1](https://github.com/CarlosAdir/PVC/wiki/Trabalho1)
 
-### [ ] [Trabalho 2](https://github.com/CarlosAdir/PVC/wiki/Trabalho2)
+* [ ] [Trabalho 2](https://github.com/CarlosAdir/PVC/wiki/Trabalho2)
 
-### [ ] [Trabalho 3](https://github.com/CarlosAdir/PVC/wiki/Trabalho3)
+* [ ] [Trabalho 3](https://github.com/CarlosAdir/PVC/wiki/Trabalho3)
 
-### [ ] [Trabalho 4](https://github.com/CarlosAdir/PVC/wiki/Trabalho4)
+* [ ] [Trabalho 4](https://github.com/CarlosAdir/PVC/wiki/Trabalho4)
 
-### [ ] [Trabalho 5](https://github.com/CarlosAdir/PVC/wiki/Trabalho5)
+* [ ] [Trabalho 5](https://github.com/CarlosAdir/PVC/wiki/Trabalho5)
 
-### [ ] [Trabalho 6](https://github.com/CarlosAdir/PVC/wiki/Trabalho6)
+* [ ] [Trabalho 6](https://github.com/CarlosAdir/PVC/wiki/Trabalho6)
 
-### [ ] [Trabalho 7](https://github.com/CarlosAdir/PVC/wiki/Trabalho7)
+* [ ] [Trabalho 7](https://github.com/CarlosAdir/PVC/wiki/Trabalho7)
 
 
 # Configurações do sistema
